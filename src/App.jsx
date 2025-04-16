@@ -1,5 +1,7 @@
+import People from "./components/People";
+
 const App = () => {
-  return <h1>Redux</h1>;
+  return <People />;
 };
 
 export default App;
