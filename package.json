@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "server": "json-server -p 5500 -w ./src/db/db.json",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
